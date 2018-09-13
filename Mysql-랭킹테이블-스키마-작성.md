@@ -1,8 +1,9 @@
 |컬럼명(한) | 컬럼명(영) | 데이터타입 | PK여부 | PK순서 | NOT NULL | DEFAULT |
 |---- | ---- | ---- | ---- |---- | ---- | ---- | 
 | id | 아이디 | varchar(255) |  Y | 1 | Y | |
-| id | 아이디 | varchar(255) |  Y | 1 | Y | |
-| id | 아이디 | varchar(255) |  Y | 1 | Y | |
+| version | 버전 | varchar(255) |   |  | | |
+| score | 점수 | bigint(20) |   |  | Y | |
+| deck | 덱 | varchar(255) |   |  | Y | |
 
 
      CREATE TABLE rank_info
