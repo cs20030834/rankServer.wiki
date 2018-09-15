@@ -1,3 +1,6 @@
+*) mysql 데몬실행
+ - service mysqld start
+
 |컬럼명(한) | 컬럼명(영) | 데이터타입 | PK여부 | PK순서 | NOT NULL | DEFAULT |
 |---- | ---- | ---- | ---- |---- | ---- | ---- | 
 | id | 아이디 | varchar(255) |  Y | 1 | Y | |
