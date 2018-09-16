@@ -12,13 +12,13 @@ api호출하여 아래 두가지 기능수행
 2. 결과로는 저장되어있는 스코어 정보조회
 
 #### API 종류
-서버 API
+     서버 API
 
 #### Request URL
-http://localhost/rank
+     http://localhost/rank
 
 #### HTTP Method
-GET,POST
+     GET,POST
 
 #### Request
 
