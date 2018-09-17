@@ -8,6 +8,10 @@
 4. bitbucket로 코드이전
     - db정보뿐아니라 uri정보도 private하게 보관할 필요성있음 (aws 해킹과금대비)
 
+# 서버간 랭킹 연동
+1. 서버에 Load/Save 구체적인 정보
+    - string name(이름), int highScore(최고점수), string[] cardInfo01~08(덱정보)
+2. 해당 정보 직렬화를 통해 로드한 후 UI에 표시하는 것, 최고점수 달성시 서버에 세이브(업데이트).
 
 # 랭킹 Api
 api호출하여 아래 두가지 기능수행
