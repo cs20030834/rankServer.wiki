@@ -35,6 +35,18 @@ api호출하여 아래 두가지 기능수행
 | score | long |*Y* | 스코어 |
 | deck | <center>String</center> | *Y* | 덱 |
 
+#### Response
+    [
+    {
+        "id": "testId6",
+        "version": "1",
+        "score": 13399,
+        "deck": "a,c,d,f",
+        "created_time": "2018-09-17T12:33:59.000Z",
+        "updated_time": "2018-09-17T12:33:59.000Z"
+    }
+    ]
+
 #### Request Example
 ```
 http://localhost/rank?id=testId&score=12345&deck=a,b,c
