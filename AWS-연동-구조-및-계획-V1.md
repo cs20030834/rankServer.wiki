@@ -1,29 +1,29 @@
-1. 구조
+## 1. 구조
 
 | 구조도 |
 | ---------- | 
 | ![okjsp logo](https://github.com/cs20030834/rankServer/blob/master/rankServerV1.png) |
 
-2. RDS
+## 2. RDS
  - mysql을 선택한 이유
      - Add보다 update가 빈번하기 때문
      - 추후 데이터추가와 확장성이 중요하다면 dynamoDB 도입을 고려
 
-3. LAMBDA
+## 3. LAMBDA
  - EC2를 사용하는 것보다 관리리소스가 적게 들기때문에 사용함
  - 추호 단순DB update용도가 아닌, 인증로직이 필요하다면 EC2로 갈아타거나 cognite를 사용해야될 필요있음
  - 테스트용도로 /rank API get을 구현
      - select * from rank_info limit 20; 
 
-4. API GW
+## 4. API GW
  - 일단 AWS SDK를 사용하게 되면 바로 LAMBDA에 접근이 가능하여 활용을 안 할 수 도 있음
 
-5. 실제연동 사항
+## 5. 실제연동 사항
  - https://docs.aws.amazon.com/mobile/sdkforunity/developerguide/what-is-unity-plugin.html 의 샘플구동
  - LAMBDA를 실행하여 DB테이블을 읽어오는 구조
  - 파라미터 세팅 샘플도 있으나, 실제로 사용하지는 않음 (테스트용도 LAMBDA이기 때문)
 
-6. 차후 생각할점 - 인증
+## 6. 차후 생각할점 - 인증
   - 기본적으로 고민해야되는 부분
      - 코드를 뜯어서, 혹은 호출 패킷을 분석하여 똑같은 방식으로 호출을 하게된다면??
      - Q1. 게임을 통해서 랭크데이터를 전송했는가?
@@ -51,7 +51,7 @@
    - 페북같은 별도 계정제공 업체를 사용하지 않는다고 하였으니 해당부분에 대한 고민이 좀 더 필요
    - 고랭커 같은 경우는 퍼즐 풀이 프로세스를 같이 저장하여 검증하는 방법도 고려함이 좋을거 같음
 
-7. 차후 생각할점 - cognite
+## 7. 차후 생각할점 - cognite
   - 인증정보를 쉽게 관리하기 위해 사용고려
   - 페북같은 외부업체에서 제공하는 openId 뿐만 아니라 게스트ID를 이용하는 부분도 있음
   - 스팀ID를 활용해야된다면 같이 써야될 수 도 있음
